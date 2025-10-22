@@ -16,7 +16,7 @@ result = model.invoke("What is sum of 2 + 2 ")
 
 # This is from the using Local LLM
 
-from langchain_huggingface import ChatHuggingFace, HuggingFacePipeline
+from langchain_hugging face import ChatHuggingFace, HuggingFacePipeline
 
 llm = HuggingFacePipeline.from_model_id(
     model_id="google/flan-t5-small",
